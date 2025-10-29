@@ -1,0 +1,338 @@
+2025-02-22 22:01:13,008 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2468
+2025-02-22 22:01:13,009 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-22 22:01:13,024 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-22 22:01:14,135 - WARNING -  * Debugger is active!
+2025-02-22 22:01:14,139 - INFO -  * Debugger PIN: 112-807-866
+2025-02-22 22:01:19,351 - INFO - 127.0.0.1 - - [22/Feb/2025 22:01:19] "GET / HTTP/1.1" 200 -
+2025-02-22 22:01:19,425 - INFO - 127.0.0.1 - - [22/Feb/2025 22:01:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-02-22 22:02:17,394 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\app.py', reloading
+2025-02-22 22:02:17,395 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\app.py', reloading
+2025-02-22 22:02:18,512 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-22 22:02:19,551 - WARNING -  * Debugger is active!
+2025-02-22 22:02:19,554 - INFO -  * Debugger PIN: 112-807-866
+2025-02-22 22:02:26,166 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-02-22 22:02:26,166 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-22 22:02:26,175 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-22 22:02:27,144 - WARNING -  * Debugger is active!
+2025-02-22 22:02:27,148 - INFO -  * Debugger PIN: 112-807-866
+2025-02-22 22:03:15,528 - INFO - 127.0.0.1 - - [22/Feb/2025 22:03:15] "GET / HTTP/1.1" 200 -
+2025-02-22 22:03:20,243 - INFO - 127.0.0.1 - - [22/Feb/2025 22:03:20] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:03:27,510 - INFO - 127.0.0.1 - - [22/Feb/2025 22:03:27] "POST /clean_data HTTP/1.1" 200 -
+2025-02-22 22:04:04,028 - INFO - 127.0.0.1 - - [22/Feb/2025 22:04:04] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:04:19,337 - INFO - 127.0.0.1 - - [22/Feb/2025 22:04:19] "POST /clean_data HTTP/1.1" 200 -
+2025-02-22 22:43:24,040 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-02-22 22:43:24,041 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-22 22:43:24,057 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-22 22:43:25,099 - WARNING -  * Debugger is active!
+2025-02-22 22:43:25,104 - INFO -  * Debugger PIN: 112-807-866
+2025-02-22 22:43:29,376 - INFO - 127.0.0.1 - - [22/Feb/2025 22:43:29] "GET / HTTP/1.1" 200 -
+2025-02-22 22:43:29,386 - INFO - 127.0.0.1 - - [22/Feb/2025 22:43:29] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+2025-02-22 22:43:29,634 - INFO - 127.0.0.1 - - [22/Feb/2025 22:43:29] "[33mGET /static/js/main.js HTTP/1.1[0m" 404 -
+2025-02-22 22:43:56,516 - INFO - 127.0.0.1 - - [22/Feb/2025 22:43:56] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+2025-02-22 22:44:28,987 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-02-22 22:44:28,987 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-22 22:44:28,998 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-22 22:44:29,996 - WARNING -  * Debugger is active!
+2025-02-22 22:44:30,000 - INFO -  * Debugger PIN: 112-807-866
+2025-02-22 22:44:42,400 - INFO - 127.0.0.1 - - [22/Feb/2025 22:44:42] "GET / HTTP/1.1" 200 -
+2025-02-22 22:44:49,378 - INFO - 127.0.0.1 - - [22/Feb/2025 22:44:49] "GET / HTTP/1.1" 200 -
+2025-02-22 22:44:53,565 - INFO - 127.0.0.1 - - [22/Feb/2025 22:44:53] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:48:52,568 - INFO - 127.0.0.1 - - [22/Feb/2025 22:48:52] "GET / HTTP/1.1" 200 -
+2025-02-22 22:48:56,519 - INFO - 127.0.0.1 - - [22/Feb/2025 22:48:56] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:49:02,577 - INFO - 127.0.0.1 - - [22/Feb/2025 22:49:02] "POST /clean_data HTTP/1.1" 200 -
+2025-02-22 22:49:38,795 - INFO - 127.0.0.1 - - [22/Feb/2025 22:49:38] "GET / HTTP/1.1" 200 -
+2025-02-22 22:49:44,711 - INFO - 127.0.0.1 - - [22/Feb/2025 22:49:44] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:50:04,123 - INFO - 127.0.0.1 - - [22/Feb/2025 22:50:04] "GET / HTTP/1.1" 200 -
+2025-02-22 22:53:50,465 - INFO - 127.0.0.1 - - [22/Feb/2025 22:53:50] "GET / HTTP/1.1" 200 -
+2025-02-22 22:54:00,721 - INFO - 127.0.0.1 - - [22/Feb/2025 22:54:00] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:54:29,461 - INFO - 127.0.0.1 - - [22/Feb/2025 22:54:29] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:54:37,383 - INFO - 127.0.0.1 - - [22/Feb/2025 22:54:37] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:54:49,640 - INFO - 127.0.0.1 - - [22/Feb/2025 22:54:49] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:55:08,072 - INFO - 127.0.0.1 - - [22/Feb/2025 22:55:08] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:56:17,481 - INFO - 127.0.0.1 - - [22/Feb/2025 22:56:17] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:57:06,221 - INFO - 127.0.0.1 - - [22/Feb/2025 22:57:06] "GET / HTTP/1.1" 200 -
+2025-02-22 22:57:07,285 - INFO - 127.0.0.1 - - [22/Feb/2025 22:57:07] "GET / HTTP/1.1" 200 -
+2025-02-22 22:57:12,235 - INFO - 127.0.0.1 - - [22/Feb/2025 22:57:12] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 22:58:27,106 - INFO - 127.0.0.1 - - [22/Feb/2025 22:58:27] "GET / HTTP/1.1" 200 -
+2025-02-22 22:58:31,066 - INFO - 127.0.0.1 - - [22/Feb/2025 22:58:31] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-22 23:06:49,567 - INFO - 127.0.0.1 - - [22/Feb/2025 23:06:49] "GET / HTTP/1.1" 200 -
+2025-02-22 23:06:53,059 - INFO - 127.0.0.1 - - [22/Feb/2025 23:06:53] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:09:00,038 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-02-23 11:09:00,039 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-23 11:09:00,057 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 11:09:01,079 - WARNING -  * Debugger is active!
+2025-02-23 11:09:01,084 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 11:09:11,880 - INFO - 127.0.0.1 - - [23/Feb/2025 11:09:11] "GET / HTTP/1.1" 200 -
+2025-02-23 11:09:19,014 - INFO - 127.0.0.1 - - [23/Feb/2025 11:09:19] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:09:45,872 - INFO - 127.0.0.1 - - [23/Feb/2025 11:09:45] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:10:12,401 - INFO - 127.0.0.1 - - [23/Feb/2025 11:10:12] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:10:13,558 - INFO - 127.0.0.1 - - [23/Feb/2025 11:10:13] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:10:18,328 - INFO - 127.0.0.1 - - [23/Feb/2025 11:10:18] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:10:37,363 - INFO - 127.0.0.1 - - [23/Feb/2025 11:10:37] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:15:48,740 - INFO - 127.0.0.1 - - [23/Feb/2025 11:15:48] "GET / HTTP/1.1" 200 -
+2025-02-23 11:15:53,351 - INFO - 127.0.0.1 - - [23/Feb/2025 11:15:53] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:15:58,585 - INFO - 127.0.0.1 - - [23/Feb/2025 11:15:58] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:16:51,912 - INFO - 127.0.0.1 - - [23/Feb/2025 11:16:51] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:18:54,805 - INFO - 127.0.0.1 - - [23/Feb/2025 11:18:54] "GET / HTTP/1.1" 200 -
+2025-02-23 11:19:31,290 - INFO - 127.0.0.1 - - [23/Feb/2025 11:19:31] "GET / HTTP/1.1" 200 -
+2025-02-23 11:19:36,120 - INFO - 127.0.0.1 - - [23/Feb/2025 11:19:36] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:19:40,578 - INFO - 127.0.0.1 - - [23/Feb/2025 11:19:40] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:21:14,624 - INFO - 127.0.0.1 - - [23/Feb/2025 11:21:14] "GET / HTTP/1.1" 200 -
+2025-02-23 11:21:19,373 - INFO - 127.0.0.1 - - [23/Feb/2025 11:21:19] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:21:52,042 - INFO - 127.0.0.1 - - [23/Feb/2025 11:21:52] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:25:11,863 - INFO - 127.0.0.1 - - [23/Feb/2025 11:25:11] "GET / HTTP/1.1" 200 -
+2025-02-23 11:25:19,960 - INFO - 127.0.0.1 - - [23/Feb/2025 11:25:19] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:25:53,572 - INFO - 127.0.0.1 - - [23/Feb/2025 11:25:53] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:28:51,132 - INFO - 127.0.0.1 - - [23/Feb/2025 11:28:51] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:32:29,676 - INFO - 127.0.0.1 - - [23/Feb/2025 11:32:29] "GET / HTTP/1.1" 200 -
+2025-02-23 11:32:39,814 - INFO - 127.0.0.1 - - [23/Feb/2025 11:32:39] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:32:55,292 - INFO - 127.0.0.1 - - [23/Feb/2025 11:32:55] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:34:45,381 - INFO - 127.0.0.1 - - [23/Feb/2025 11:34:45] "GET / HTTP/1.1" 200 -
+2025-02-23 11:35:37,331 - INFO - 127.0.0.1 - - [23/Feb/2025 11:35:37] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:38:46,473 - INFO - 127.0.0.1 - - [23/Feb/2025 11:38:46] "GET / HTTP/1.1" 200 -
+2025-02-23 11:38:56,492 - INFO - 127.0.0.1 - - [23/Feb/2025 11:38:56] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:39:13,936 - INFO - 127.0.0.1 - - [23/Feb/2025 11:39:13] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:39:42,173 - INFO - 127.0.0.1 - - [23/Feb/2025 11:39:42] "GET /get_columns/users HTTP/1.1" 200 -
+2025-02-23 11:40:39,160 - INFO - 127.0.0.1 - - [23/Feb/2025 11:40:39] "GET / HTTP/1.1" 200 -
+2025-02-23 11:41:32,594 - INFO - 127.0.0.1 - - [23/Feb/2025 11:41:32] "GET / HTTP/1.1" 200 -
+2025-02-23 11:41:50,574 - INFO - 127.0.0.1 - - [23/Feb/2025 11:41:50] "GET / HTTP/1.1" 200 -
+2025-02-23 11:41:58,840 - INFO - 127.0.0.1 - - [23/Feb/2025 11:41:58] "GET /get_columns/users HTTP/1.1" 200 -
+2025-02-23 11:42:15,950 - INFO - 127.0.0.1 - - [23/Feb/2025 11:42:15] "GET / HTTP/1.1" 200 -
+2025-02-23 11:42:27,041 - INFO - 127.0.0.1 - - [23/Feb/2025 11:42:27] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:42:46,432 - INFO - 127.0.0.1 - - [23/Feb/2025 11:42:46] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 11:45:28,110 - INFO - 127.0.0.1 - - [23/Feb/2025 11:45:28] "GET / HTTP/1.1" 200 -
+2025-02-23 11:46:21,659 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\orm\\__init__.py', reloading
+2025-02-23 11:46:21,696 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\orm\\decl_api.py', reloading
+2025-02-23 11:46:21,778 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\sql\\schema.py', reloading
+2025-02-23 11:46:21,925 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\sql\\base.py', reloading
+2025-02-23 11:46:21,999 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-02-23 11:46:22,027 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\event\\__init__.py', reloading
+2025-02-23 11:46:22,044 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\util\\__init__.py', reloading
+2025-02-23 11:46:22,074 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\util\\_collections.py', reloading
+2025-02-23 11:46:22,105 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\util\\_py_collections.py', reloading
+2025-02-23 11:46:22,144 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\util\\typing.py', reloading
+2025-02-23 11:46:22,180 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\event\\registry.py', reloading
+2025-02-23 11:46:22,208 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\sql\\__init__.py', reloading
+2025-02-23 11:46:22,226 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py', reloading
+2025-02-23 11:46:22,248 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\inspection.py', reloading
+2025-02-23 11:46:22,273 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\orm\\mapper.py', reloading
+2025-02-23 11:46:22,941 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 11:46:27,038 - WARNING -  * Debugger is active!
+2025-02-23 11:46:27,044 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 11:46:47,227 - INFO - 127.0.0.1 - - [23/Feb/2025 11:46:47] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:47:00,236 - INFO - 127.0.0.1 - - [23/Feb/2025 11:47:00] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:49:35,753 - INFO - 127.0.0.1 - - [23/Feb/2025 11:49:35] "GET / HTTP/1.1" 200 -
+2025-02-23 11:49:42,637 - INFO - 127.0.0.1 - - [23/Feb/2025 11:49:42] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:50:57,735 - INFO - 127.0.0.1 - - [23/Feb/2025 11:50:57] "GET / HTTP/1.1" 200 -
+2025-02-23 11:51:02,487 - INFO - 127.0.0.1 - - [23/Feb/2025 11:51:02] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:51:20,282 - INFO - 127.0.0.1 - - [23/Feb/2025 11:51:20] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:51:24,152 - INFO - 127.0.0.1 - - [23/Feb/2025 11:51:24] "GET / HTTP/1.1" 200 -
+2025-02-23 11:51:27,931 - INFO - 127.0.0.1 - - [23/Feb/2025 11:51:27] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:51:33,925 - INFO - 127.0.0.1 - - [23/Feb/2025 11:51:33] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:52:48,974 - INFO - 127.0.0.1 - - [23/Feb/2025 11:52:48] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:53:18,341 - INFO - 127.0.0.1 - - [23/Feb/2025 11:53:18] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:53:50,049 - INFO - 127.0.0.1 - - [23/Feb/2025 11:53:50] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:53:56,842 - INFO - 127.0.0.1 - - [23/Feb/2025 11:53:56] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:54:07,931 - INFO - 127.0.0.1 - - [23/Feb/2025 11:54:07] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:54:49,485 - INFO - 127.0.0.1 - - [23/Feb/2025 11:54:49] "GET / HTTP/1.1" 200 -
+2025-02-23 11:54:53,475 - INFO - 127.0.0.1 - - [23/Feb/2025 11:54:53] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:55:46,271 - INFO - 127.0.0.1 - - [23/Feb/2025 11:55:46] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:57:03,164 - INFO - 127.0.0.1 - - [23/Feb/2025 11:57:03] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:57:28,142 - INFO - 127.0.0.1 - - [23/Feb/2025 11:57:28] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:57:37,823 - INFO - 127.0.0.1 - - [23/Feb/2025 11:57:37] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 11:58:39,826 - INFO - 127.0.0.1 - - [23/Feb/2025 11:58:39] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:04:31,696 - INFO - 127.0.0.1 - - [23/Feb/2025 12:04:31] "GET / HTTP/1.1" 200 -
+2025-02-23 12:04:35,210 - INFO - 127.0.0.1 - - [23/Feb/2025 12:04:35] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:05:03,772 - ERROR - Error cleaning data: 'table_name'
+2025-02-23 12:05:03,773 - INFO - 127.0.0.1 - - [23/Feb/2025 12:05:03] "[35m[1mPOST /clean_data HTTP/1.1[0m" 500 -
+2025-02-23 12:05:29,203 - ERROR - Error cleaning data: 'table_name'
+2025-02-23 12:05:29,204 - INFO - 127.0.0.1 - - [23/Feb/2025 12:05:29] "[35m[1mPOST /clean_data HTTP/1.1[0m" 500 -
+2025-02-23 12:07:06,451 - INFO - 127.0.0.1 - - [23/Feb/2025 12:07:06] "GET / HTTP/1.1" 200 -
+2025-02-23 12:07:11,151 - INFO - 127.0.0.1 - - [23/Feb/2025 12:07:11] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:07:22,408 - INFO - 127.0.0.1 - - [23/Feb/2025 12:07:22] "GET / HTTP/1.1" 200 -
+2025-02-23 12:07:37,028 - INFO - 127.0.0.1 - - [23/Feb/2025 12:07:37] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:08:05,057 - INFO - 127.0.0.1 - - [23/Feb/2025 12:08:05] "GET / HTTP/1.1" 200 -
+2025-02-23 12:08:09,556 - INFO - 127.0.0.1 - - [23/Feb/2025 12:08:09] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:08:15,174 - INFO - 127.0.0.1 - - [23/Feb/2025 12:08:15] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:08:34,148 - INFO - 127.0.0.1 - - [23/Feb/2025 12:08:34] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:17:40,710 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\cleaning.py', reloading
+2025-02-23 12:17:40,711 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\cleaning.py', reloading
+2025-02-23 12:17:41,405 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 12:17:43,299 - WARNING -  * Debugger is active!
+2025-02-23 12:17:43,305 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 12:20:17,206 - INFO - 127.0.0.1 - - [23/Feb/2025 12:20:17] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:20:38,345 - ERROR - Error cleaning data: expected string or bytes-like object, got 'int'
+2025-02-23 12:20:38,346 - INFO - 127.0.0.1 - - [23/Feb/2025 12:20:38] "[35m[1mPOST /clean_data HTTP/1.1[0m" 500 -
+2025-02-23 12:20:45,283 - INFO - 127.0.0.1 - - [23/Feb/2025 12:20:45] "GET / HTTP/1.1" 200 -
+2025-02-23 12:20:50,835 - INFO - 127.0.0.1 - - [23/Feb/2025 12:20:50] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:20:56,306 - INFO - 127.0.0.1 - - [23/Feb/2025 12:20:56] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:21:09,261 - INFO - 127.0.0.1 - - [23/Feb/2025 12:21:09] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:21:32,333 - INFO - 127.0.0.1 - - [23/Feb/2025 12:21:32] "GET / HTTP/1.1" 200 -
+2025-02-23 12:21:52,641 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\frontend\\server.py', reloading
+2025-02-23 12:21:52,946 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 12:21:54,008 - WARNING -  * Debugger is active!
+2025-02-23 12:21:54,013 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 12:22:05,764 - INFO -  * Detected change in 'D:\\Proj\\Flask_app\\frontend\\server.py', reloading
+2025-02-23 12:22:06,315 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 12:22:07,600 - WARNING -  * Debugger is active!
+2025-02-23 12:22:07,603 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 12:22:07,636 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\html.py', reloading
+2025-02-23 12:22:07,647 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\iframe.py', reloading
+2025-02-23 12:22:07,656 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\image.py', reloading
+2025-02-23 12:22:07,667 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\json.py', reloading
+2025-02-23 12:22:07,680 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\layouts.py', reloading
+2025-02-23 12:22:07,691 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\map.py', reloading
+2025-02-23 12:22:07,704 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\markdown.py', reloading
+2025-02-23 12:22:07,716 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\media.py', reloading
+2025-02-23 12:22:07,727 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\metric.py', reloading
+2025-02-23 12:22:07,738 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\plotly_chart.py', reloading
+2025-02-23 12:22:07,750 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\progress.py', reloading
+2025-02-23 12:22:07,762 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\pyplot.py', reloading
+2025-02-23 12:22:07,770 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\snow.py', reloading
+2025-02-23 12:22:07,781 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\text.py', reloading
+2025-02-23 12:22:07,813 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\toast.py', reloading
+2025-02-23 12:22:07,837 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\vega_charts.py', reloading
+2025-02-23 12:22:07,856 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\audio_input.py', reloading
+2025-02-23 12:22:07,871 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\button.py', reloading
+2025-02-23 12:22:07,884 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\button_group.py', reloading
+2025-02-23 12:22:07,896 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\camera_input.py', reloading
+2025-02-23 12:22:07,907 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\chat.py', reloading
+2025-02-23 12:22:07,921 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\checkbox.py', reloading
+2025-02-23 12:22:07,935 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\color_picker.py', reloading
+2025-02-23 12:22:07,948 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\data_editor.py', reloading
+2025-02-23 12:22:07,959 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\file_uploader.py', reloading
+2025-02-23 12:22:07,971 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\multiselect.py', reloading
+2025-02-23 12:22:07,983 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\number_input.py', reloading
+2025-02-23 12:22:07,994 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\radio.py', reloading
+2025-02-23 12:22:08,006 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\select_slider.py', reloading
+2025-02-23 12:22:08,018 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\selectbox.py', reloading
+2025-02-23 12:22:08,032 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\slider.py', reloading
+2025-02-23 12:22:08,043 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\text_widgets.py', reloading
+2025-02-23 12:22:08,055 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\widgets\\time_widgets.py', reloading
+2025-02-23 12:22:08,069 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\write.py', reloading
+2025-02-23 12:22:08,082 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\type_util.py', reloading
+2025-02-23 12:22:08,082 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\built_in_chart_utils.py', reloading
+2025-02-23 12:22:08,091 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\utils.py', reloading
+2025-02-23 12:22:08,102 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\uploaded_file_manager.py', reloading
+2025-02-23 12:22:08,103 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\dataframe_util.py', reloading
+2025-02-23 12:22:08,115 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\state\\common.py', reloading
+2025-02-23 12:22:08,124 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\image_utils.py', reloading
+2025-02-23 12:22:08,125 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\column_config_utils.py', reloading
+2025-02-23 12:22:08,137 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\color_util.py', reloading
+2025-02-23 12:22:08,138 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyarrow\\__init__.py', reloading
+2025-02-23 12:22:08,148 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\event_utils.py', reloading
+2025-02-23 12:22:08,154 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\state\\query_params_proxy.py', reloading
+2025-02-23 12:22:08,156 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pydeck\\__init__.py', reloading
+2025-02-23 12:22:08,165 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\state\\session_state_proxy.py', reloading
+2025-02-23 12:22:08,169 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\__init__.py', reloading
+2025-02-23 12:22:08,187 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextlib.py', reloading
+2025-02-23 12:22:08,199 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py', reloading
+2025-02-23 12:22:08,201 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\api\\__init__.py', reloading
+2025-02-23 12:22:08,211 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py', reloading
+2025-02-23 12:22:08,226 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\typing.py', reloading
+2025-02-23 12:22:08,236 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sqlalchemy\\engine\\_py_row.py', reloading
+2025-02-23 12:22:08,250 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py', reloading
+2025-02-23 12:22:08,264 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uvicorn\\config.py', reloading
+2025-02-23 12:22:08,277 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uvicorn\\main.py', reloading
+2025-02-23 12:22:08,287 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\__init__.py', reloading
+2025-02-23 12:22:08,301 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uvicorn\\_types.py', reloading
+2025-02-23 12:22:08,332 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\types.py', reloading
+2025-02-23 12:22:08,346 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\cache_data_api.py', reloading
+2025-02-23 12:22:08,362 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\cache_resource_api.py', reloading
+2025-02-23 12:22:08,378 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\legacy_cache_api.py', reloading
+2025-02-23 12:22:08,392 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\cache_utils.py', reloading
+2025-02-23 12:22:08,408 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\cached_message_replay.py', reloading
+2025-02-23 12:22:08,423 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\stats.py', reloading
+2025-02-23 12:22:08,438 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\runtime\\caching\\hashing.py', reloading
+2025-02-23 12:22:08,455 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\Image.py', reloading
+2025-02-23 12:22:08,465 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\connections\\__init__.py', reloading
+2025-02-23 12:22:08,478 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\connections\\base_connection.py', reloading
+2025-02-23 12:22:08,492 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\connections\\snowflake_connection.py', reloading
+2025-02-23 12:22:08,503 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\connections\\snowpark_connection.py', reloading
+2025-02-23 12:22:08,517 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\connections\\sql_connection.py', reloading
+2025-02-23 12:22:08,529 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\elements\\lib\\column_types.py', reloading
+2025-02-23 12:22:08,539 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\source_util.py', reloading
+2025-02-23 12:22:08,555 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-02-23 12:22:08,568 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GifImagePlugin.py', reloading
+2025-02-23 12:22:08,580 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageFile.py', reloading
+2025-02-23 12:22:08,588 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\vegalite\\__init__.py', reloading
+2025-02-23 12:22:08,601 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\vegalite\\v5\\__init__.py', reloading
+2025-02-23 12:22:08,630 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\vegalite\\v5\\schema\\core.py', reloading
+2025-02-23 12:22:08,863 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 12:22:09,897 - WARNING -  * Debugger is active!
+2025-02-23 12:22:09,900 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 12:22:10,175 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\io\\clipboards.py', reloading
+2025-02-23 12:22:10,184 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\io\\spss.py', reloading
+2025-02-23 12:22:10,199 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\io\\sql.py', reloading
+2025-02-23 12:22:10,210 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\util\\_tester.py', reloading
+2025-02-23 12:22:10,222 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\core\\tools\\datetimes.py', reloading
+2025-02-23 12:22:10,248 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\core\\generic.py', reloading
+2025-02-23 12:22:10,264 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\models.py', reloading
+2025-02-23 12:22:10,274 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\__init__.py', reloading
+2025-02-23 12:22:10,285 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\api.py', reloading
+2025-02-23 12:22:10,306 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py', reloading
+2025-02-23 12:22:10,318 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py', reloading
+2025-02-23 12:22:10,329 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py', reloading
+2025-02-23 12:22:10,339 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py', reloading
+2025-02-23 12:22:10,356 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\os.py', reloading
+2025-02-23 12:22:10,377 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\__init__.py', reloading
+2025-02-23 12:22:10,390 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask_cors\\__init__.py', reloading
+2025-02-23 12:22:10,404 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py', reloading
+2025-02-23 12:22:10,417 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py', reloading
+2025-02-23 12:22:10,429 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pymysql\\__init__.py', reloading
+2025-02-23 12:22:10,443 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py', reloading
+2025-02-23 12:22:10,456 - INFO -  * Detected change in 'C:\\Users\\CHANDAN KUMAR SAHU\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\logging\\__init__.py', reloading
+2025-02-23 12:22:11,219 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 12:22:12,563 - WARNING -  * Debugger is active!
+2025-02-23 12:22:12,567 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 12:30:06,282 - INFO - 127.0.0.1 - - [23/Feb/2025 12:30:06] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:30:49,984 - INFO - 127.0.0.1 - - [23/Feb/2025 12:30:49] "OPTIONS /clean_data HTTP/1.1" 200 -
+2025-02-23 12:30:50,302 - INFO - 127.0.0.1 - - [23/Feb/2025 12:30:50] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:31:02,214 - INFO - 127.0.0.1 - - [23/Feb/2025 12:31:02] "OPTIONS /clean_data HTTP/1.1" 200 -
+2025-02-23 12:31:02,505 - INFO - 127.0.0.1 - - [23/Feb/2025 12:31:02] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:33:19,266 - INFO - 127.0.0.1 - - [23/Feb/2025 12:33:19] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:33:24,642 - INFO - 127.0.0.1 - - [23/Feb/2025 12:33:24] "OPTIONS /clean_data HTTP/1.1" 200 -
+2025-02-23 12:33:24,933 - INFO - 127.0.0.1 - - [23/Feb/2025 12:33:24] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 12:34:30,736 - INFO - 127.0.0.1 - - [23/Feb/2025 12:34:30] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 12:34:34,796 - INFO - 127.0.0.1 - - [23/Feb/2025 12:34:34] "OPTIONS /clean_data HTTP/1.1" 200 -
+2025-02-23 12:34:35,072 - INFO - 127.0.0.1 - - [23/Feb/2025 12:34:35] "POST /clean_data HTTP/1.1" 200 -
+2025-02-23 20:35:40,430 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-02-23 20:35:40,432 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-23 20:35:40,450 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-23 20:35:41,523 - WARNING -  * Debugger is active!
+2025-02-23 20:35:41,528 - INFO -  * Debugger PIN: 112-807-866
+2025-02-23 20:35:47,692 - INFO - 127.0.0.1 - - [23/Feb/2025 20:35:47] "GET / HTTP/1.1" 200 -
+2025-02-23 20:35:47,763 - INFO - 127.0.0.1 - - [23/Feb/2025 20:35:47] "GET /static/style.css HTTP/1.1" 200 -
+2025-02-23 20:35:47,952 - INFO - 127.0.0.1 - - [23/Feb/2025 20:35:47] "GET /static/script.js HTTP/1.1" 200 -
+2025-02-23 20:35:48,283 - INFO - 127.0.0.1 - - [23/Feb/2025 20:35:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-02-23 20:36:10,076 - INFO - 127.0.0.1 - - [23/Feb/2025 20:36:10] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-02-23 20:36:29,585 - INFO - 127.0.0.1 - - [23/Feb/2025 20:36:29] "POST /clean_data HTTP/1.1" 200 -
+2025-02-24 20:16:37,200 - INFO - 127.0.0.1 - - [24/Feb/2025 20:16:37] "GET / HTTP/1.1" 200 -
+2025-02-24 20:16:37,215 - INFO - 127.0.0.1 - - [24/Feb/2025 20:16:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-24 20:16:37,439 - INFO - 127.0.0.1 - - [24/Feb/2025 20:16:37] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-19 23:20:26,252 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:2469
+2025-03-19 23:20:26,254 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-19 23:20:26,274 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-19 23:20:27,481 - WARNING -  * Debugger is active!
+2025-03-19 23:20:27,489 - INFO -  * Debugger PIN: 112-807-866
+2025-03-19 23:20:33,243 - INFO - 127.0.0.1 - - [19/Mar/2025 23:20:33] "GET / HTTP/1.1" 200 -
+2025-03-19 23:20:33,396 - INFO - 127.0.0.1 - - [19/Mar/2025 23:20:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-19 23:20:33,490 - INFO - 127.0.0.1 - - [19/Mar/2025 23:20:33] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-19 23:20:33,824 - INFO - 127.0.0.1 - - [19/Mar/2025 23:20:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-19 23:21:07,545 - INFO - 127.0.0.1 - - [19/Mar/2025 23:21:07] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-03-19 23:21:39,278 - INFO - 127.0.0.1 - - [19/Mar/2025 23:21:39] "POST /clean_data HTTP/1.1" 200 -
+2025-03-19 23:21:53,725 - INFO - 127.0.0.1 - - [19/Mar/2025 23:21:53] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-03-19 23:22:02,907 - INFO - 127.0.0.1 - - [19/Mar/2025 23:22:02] "POST /clean_data HTTP/1.1" 200 -
+2025-03-19 23:22:06,488 - INFO - 127.0.0.1 - - [19/Mar/2025 23:22:06] "GET /get_columns/raw_data HTTP/1.1" 200 -
+2025-03-19 23:24:34,307 - INFO - 127.0.0.1 - - [19/Mar/2025 23:24:34] "GET / HTTP/1.1" 200 -
+2025-03-19 23:24:34,361 - INFO - 127.0.0.1 - - [19/Mar/2025 23:24:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-19 23:24:34,557 - INFO - 127.0.0.1 - - [19/Mar/2025 23:24:34] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-19 23:24:49,496 - INFO - 127.0.0.1 - - [19/Mar/2025 23:24:49] "GET /get_columns/users HTTP/1.1" 200 -
+2025-03-19 23:25:18,381 - INFO - 127.0.0.1 - - [19/Mar/2025 23:25:18] "GET /get_columns/raw_data HTTP/1.1" 200 -
